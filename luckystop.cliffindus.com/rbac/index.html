@@ -4,6 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Lucky Stop · RBAC &amp; Security Architecture</title>
+  <meta name="robots" content="noindex"/>
   <meta name="description" content="How Lucky Stop's role-based access control, fraud engine, and security architecture actually work under the hood, a technical deep-dive for investors, partners, and engineers."/>
   <link rel="canonical" href="https://luckystop.cliffindus.com/rbac/"/>
   <meta name="theme-color" content="#0F1C2E"/>
@@ -354,7 +355,7 @@
   </section>
 
   <div class="strip">
-    <div class="strip-item"><div class="strip-num r">12</div><div class="strip-lbl">Stores across Texas</div></div>
+    <div class="strip-item"><div class="strip-num r">12</div><div class="strip-lbl">Stores in Texas and Oklahoma</div></div>
     <div class="strip-item"><div class="strip-num">5</div><div class="strip-lbl">Distinct access roles</div></div>
     <div class="strip-item"><div class="strip-num">2</div><div class="strip-lbl">Platforms: mobile + admin web</div></div>
     <div class="strip-item"><div class="strip-num r">$0</div><div class="strip-lbl">Cost to the customer</div></div>
@@ -365,7 +366,7 @@
     <div class="eyebrow" data-reveal>The Project</div>
     <h2 class="section-title" data-reveal>A loyalty platform for a real 12-store chain</h2>
     <div class="prose" data-reveal>
-      <p>Lucky Stop is a Texas gas-station chain. Their loyalty app is free for customers, earns cashback on every purchase, and gives stores a full operations layer underneath it: staff scheduling, inventory requests, daily reporting, and store-to-store messaging, all gated by exactly who is allowed to see and do what.</p>
+      <p>Lucky Stop is a gas-station chain in Texas and Oklahoma. Their loyalty app is free for customers, earns cashback on every purchase, and gives stores a full operations layer underneath it: staff scheduling, inventory requests, daily reporting, and store-to-store messaging, all gated by exactly who is allowed to see and do what.</p>
       <p>The platform pays for itself the same way it pays the business: stores cover a monthly subscription plus a small platform fee on the cashback they issue. Customers never pay a cent.</p>
     </div>
   </section>
@@ -566,7 +567,7 @@ router.post(<span class="str">'/billing'</span>, authenticate,
     <div class="eyebrow" data-reveal>Business Model</div>
     <h2 class="section-title" data-reveal>How the platform actually makes money</h2>
     <div class="f-grid" data-reveal>
-      <div class="f-card"><span class="f-card-icon">📍</span><h3>Scale</h3><p>12 stores, Texas.</p></div>
+      <div class="f-card"><span class="f-card-icon">📍</span><h3>Scale</h3><p>12 stores, Texas and Oklahoma.</p></div>
       <div class="f-card"><span class="f-card-icon">💳</span><h3>Revenue model</h3><p>Free for customers. Stores pay a monthly subscription plus a small platform fee on cashback issued.</p></div>
       <div class="f-card"><span class="f-card-icon">🏆</span><h3>Cashback</h3><p>Tiered cashback (5 tiers) plus per-category bonus rates, with a flat cents-per-gallon mode available for gas and diesel.</p></div>
       <div class="f-card"><span class="f-card-icon">🎁</span><h3>Redemption</h3><p>Points redeem for real product credits in-store, not a third-party gift card.</p></div>
