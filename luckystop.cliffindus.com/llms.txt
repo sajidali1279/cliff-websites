@@ -1,0 +1,15 @@
+# Lucky Stop Rewards
+
+> Free loyalty app for Lucky Stop gas stations and convenience stores in Texas and Oklahoma (Denison, Sherman, Durant, Cartwright). Customers earn cashback as points on every purchase (1% at Bronze up to 5% at Platinum, plus extra cents per gallon on gas from Gold up) and redeem points for free items at the register. Available on Google Play and the App Store, in English and Spanish.
+
+## Pages
+
+- [Home](https://luckystop.cliffindus.com/): how the app works, tiers and perks, store locations, questions and answers
+- [Privacy Policy](https://luckystop.cliffindus.com/privacy): what the app collects and why
+- [Delete your account](https://luckystop.cliffindus.com/delete-account): how to delete an account and what is kept
+- [Invite](https://luckystop.cliffindus.com/invite): joining with a friend's invite code
+
+## Apps
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.luckystop.app)
+- [App Store](https://apps.apple.com/app/id6787270736)
