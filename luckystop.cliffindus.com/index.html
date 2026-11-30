@@ -523,7 +523,7 @@
        and "Store Login" go to different pages/subdomains and stay. */
     @media (max-width: 640px) {
       nav { padding: 0 16px; }
-      a[href="#how-it-works"], a[href="#tiers"] { display: none; }
+      a[href="#how-it-works"], a[href="#tiers"], nav a[href="#stores"] { display: none; }
       .nav-link { font-size: 13px; padding: 6px 8px; white-space: nowrap; }
       .nav-btn-login { font-size: 12px; padding: 6px 10px; white-space: nowrap; }
       .nav-wordmark { font-size: 14px; }
@@ -534,7 +534,316 @@
       .hero-stats { gap: 16px; }
       .hero-stat-lbl { font-size: 11px; }
     }
+  
+    /* STORES (2026-11-29): the stores where the app works, from the app's store list */
+    .city-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: -28px 0 24px; }
+    .city-chip { font: inherit; font-size: 13px; font-weight: 600; color: var(--muted2); background: var(--surface); border: 1px solid var(--border2); border-radius: 999px; padding: 7px 14px; cursor: pointer; transition: color .15s, background .15s, border-color .15s; }
+    .city-chip span { opacity: .6; margin-left: 4px; }
+    .city-chip:hover { color: var(--text); }
+    .city-chip.on { background: var(--red); border-color: var(--red); color: #fff; }
+    .city-chip:focus-visible, .store-btn:focus-visible, .faq-item summary:focus-visible { outline: 2px solid var(--red-lt); outline-offset: 2px; }
+    .store-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+    .store-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 10px; transition: border-color .2s; }
+    .store-card:hover { border-color: var(--border2); }
+    .store-card[hidden] { display: none; }
+    .store-card h3 { font-size: 17px; font-weight: 700; letter-spacing: -0.3px; }
+    .store-addr { font-size: 14px; color: var(--muted2); line-height: 1.6; flex: 1; }
+    .store-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .store-btn { font-size: 13px; font-weight: 600; text-decoration: none; color: #fff; background: var(--red); border-radius: 10px; padding: 8px 14px; }
+    .store-btn.ghost { color: var(--text); background: rgba(255,255,255,0.06); border: 1px solid var(--border2); }
+
+    /* FAQ (2026-11-29) */
+    .faq-list { display: flex; flex-direction: column; gap: 8px; max-width: 760px; }
+    .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+    .faq-item summary { list-style: none; cursor: pointer; padding: 18px 52px 18px 22px; font-size: 16px; font-weight: 600; position: relative; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { content: '+'; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 22px; font-weight: 400; color: var(--red-lt); }
+    .faq-item[open] summary::after { content: '\2212'; }
+    .faq-item p { padding: 0 22px 20px; font-size: 15px; color: var(--muted2); line-height: 1.7; }
+    .faq-item a { color: var(--red-lt); }
   </style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://luckystop.cliffindus.com/#org",
+   "name": "Lucky Stop",
+   "url": "https://luckystop.cliffindus.com/",
+   "logo": "https://luckystop.cliffindus.com/icon-128.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://luckystop.cliffindus.com/#website",
+   "name": "Lucky Stop Rewards",
+   "url": "https://luckystop.cliffindus.com/",
+   "publisher": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "Lucky Stop Rewards",
+   "operatingSystem": "Android, iOS",
+   "applicationCategory": "LifestyleApplication",
+   "description": "Earn up to 5% cashback at Lucky Stop gas stations in Texas and Oklahoma and redeem points for free items in store.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.luckystop.app",
+    "https://apps.apple.com/app/id6787270736"
+   ],
+   "inLanguage": [
+    "en",
+    "es"
+   ],
+   "publisher": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #2",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Denison",
+    "addressRegion": "TX",
+    "postalCode": "75020",
+    "addressCountry": "US",
+    "streetAddress": "4916 Texoma Pkwy"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+19034633005",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.702746,
+    "longitude": -96.571243
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #4",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Denison",
+    "addressRegion": "TX",
+    "postalCode": "75020",
+    "addressCountry": "US"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+19037868070",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.7123880221236,
+    "longitude": -96.64819368723292
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #9",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Denison",
+    "addressRegion": "TX",
+    "postalCode": "75020",
+    "addressCountry": "US",
+    "streetAddress": "2826 W Morton St"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+19034650002",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.762853,
+    "longitude": -96.581161
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #12",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Denison",
+    "addressRegion": "TX",
+    "postalCode": "75020",
+    "addressCountry": "US",
+    "streetAddress": "1400 S Armstrong Ave"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+19034652246",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.747572,
+    "longitude": -96.546554
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #8",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sherman",
+    "addressRegion": "TX",
+    "postalCode": "75090",
+    "addressCountry": "US",
+    "streetAddress": "1621 Texoma Pkwy"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+19038920539",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.65262,
+    "longitude": -96.60743
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #10",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sherman",
+    "addressRegion": "TX",
+    "postalCode": "75090",
+    "addressCountry": "US",
+    "streetAddress": "429 N Sam Rayburn Fwy"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.639648,
+    "longitude": -96.615236
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #6",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Cartwright",
+    "addressRegion": "OK",
+    "postalCode": "74731",
+    "addressCountry": "US",
+    "streetAddress": "136 Boat Club Rd"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+15809654894",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.854144,
+    "longitude": -96.579
+   }
+  },
+  {
+   "@type": "GasStation",
+   "name": "Lucky Stop #5",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Durant",
+    "addressRegion": "OK",
+    "postalCode": "74701",
+    "addressCountry": "US",
+    "streetAddress": "106 SE 3rd Ave"
+   },
+   "parentOrganization": {
+    "@id": "https://luckystop.cliffindus.com/#org"
+   },
+   "url": "https://luckystop.cliffindus.com/#stores",
+   "telephone": "+15809422025",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.989578,
+    "longitude": -96.370476
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the Lucky Stop app free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Lucky Stop Rewards is free on Google Play and the App Store, and there are no fees for customers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much cashback do I earn?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Every purchase earns a share back based on your tier: 1% at Bronze, rising to 5% at Platinum. Gold and higher also earn extra cents per gallon on gas. The app always shows your current rate."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which stores take the app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lucky Stop stores in Denison, Sherman, Cartwright, Durant, across Texas and Oklahoma. See the store list above for addresses and directions."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I use my points?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open Redeem Rewards in the app, pick an item and show the code at the register. The cashier scans your QR code to confirm."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I need to sign up?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Just your phone number. You confirm it with a one-time code, and your account is ready in a minute."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the app in Spanish?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The app works in English and Spanish (Español)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I delete my account?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can delete it in the app, or follow the steps on our Delete your account page."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -561,6 +870,7 @@
     <div class="nav-right">
       <a href="#how-it-works" class="nav-link">How it works</a>
       <a href="#tiers" class="nav-link">Tiers</a>
+      <a href="#stores" class="nav-link">Stores</a>
       <a href="/rbac/" class="nav-link">Deep Dive</a>
       <a href="https://admin.luckystop.cliffindus.com" target="_blank" class="nav-btn-login">Store Login →</a>
     </div>
@@ -1030,6 +1340,121 @@
   </section>
 
   <hr class="section-divider"/>
+  <section id="stores" class="section">
+    <div class="eyebrow" data-reveal>Locations</div>
+    <h2 class="section-title" data-reveal>Find your Lucky Stop</h2>
+    <p class="section-sub" data-reveal>Earn and redeem with the app at these Lucky Stop stores in Texas and Oklahoma.</p>
+    <div class="city-chips" role="group" aria-label="Filter stores by city" data-reveal>
+      <button type="button" class="city-chip on" data-city="" aria-pressed="true">All stores <span>8</span></button>
+      <button type="button" class="city-chip" data-city="Denison, TX" aria-pressed="false">Denison, TX <span>4</span></button>
+      <button type="button" class="city-chip" data-city="Sherman, TX" aria-pressed="false">Sherman, TX <span>2</span></button>
+      <button type="button" class="city-chip" data-city="Cartwright, OK" aria-pressed="false">Cartwright, OK <span>1</span></button>
+      <button type="button" class="city-chip" data-city="Durant, OK" aria-pressed="false">Durant, OK <span>1</span></button>
+    </div>
+    <div class="store-grid" data-stagger>
+        <article class="store-card" data-city="Denison, TX">
+          <h3>Lucky Stop #2</h3>
+          <p class="store-addr">4916 Texoma Pkwy<br/>Denison, TX 75020</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.702746,-96.571243" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+19034633005">(903) 463-3005</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Denison, TX">
+          <h3>Lucky Stop #4</h3>
+          <p class="store-addr">Denison, TX 75020</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.7123880221236,-96.64819368723292" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+19037868070">(903) 786-8070</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Denison, TX">
+          <h3>Lucky Stop #9</h3>
+          <p class="store-addr">2826 W Morton St<br/>Denison, TX 75020</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.762853,-96.581161" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+19034650002">(903) 465-0002</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Denison, TX">
+          <h3>Lucky Stop #12</h3>
+          <p class="store-addr">1400 S Armstrong Ave<br/>Denison, TX 75020</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.747572,-96.546554" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+19034652246">(903) 465-2246</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Sherman, TX">
+          <h3>Lucky Stop #8</h3>
+          <p class="store-addr">1621 Texoma Pkwy<br/>Sherman, TX 75090</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.65262,-96.60743" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+19038920539">(903) 892-0539</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Sherman, TX">
+          <h3>Lucky Stop #10</h3>
+          <p class="store-addr">429 N Sam Rayburn Fwy<br/>Sherman, TX 75090</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.639648,-96.615236" target="_blank" rel="noopener">Directions</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Cartwright, OK">
+          <h3>Lucky Stop #6</h3>
+          <p class="store-addr">136 Boat Club Rd<br/>Cartwright, OK 74731</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.854144,-96.579" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+15809654894">(580) 965-4894</a>
+          </div>
+        </article>
+        <article class="store-card" data-city="Durant, OK">
+          <h3>Lucky Stop #5</h3>
+          <p class="store-addr">106 SE 3rd Ave<br/>Durant, OK 74701</p>
+          <div class="store-actions">
+            <a class="store-btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=33.989578,-96.370476" target="_blank" rel="noopener">Directions</a>
+            <a class="store-btn ghost" href="tel:+15809422025">(580) 942-2025</a>
+          </div>
+        </article>
+    </div>
+  </section>
+
+  <hr class="section-divider"/>
+  <section id="faq" class="section">
+    <div class="eyebrow" data-reveal>Questions</div>
+    <h2 class="section-title" data-reveal>Good to know</h2>
+    <div class="faq-list" data-reveal>
+      <details class="faq-item" open>
+        <summary>Is the Lucky Stop app free?</summary>
+        <p>Yes. Lucky Stop Rewards is free on Google Play and the App Store, and there are no fees for customers.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How much cashback do I earn?</summary>
+        <p>Every purchase earns a share back based on your tier: 1% at Bronze, rising to 5% at Platinum. Gold and higher also earn extra cents per gallon on gas. The app always shows your current rate.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which stores take the app?</summary>
+        <p>Lucky Stop stores in Denison, Sherman, Cartwright, Durant, across Texas and Oklahoma. See the store list above for addresses and directions.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I use my points?</summary>
+        <p>Open Redeem Rewards in the app, pick an item and show the code at the register. The cashier scans your QR code to confirm.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What do I need to sign up?</summary>
+        <p>Just your phone number. You confirm it with a one-time code, and your account is ready in a minute.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is the app in Spanish?</summary>
+        <p>Yes. The app works in English and Spanish (Español).</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I delete my account?</summary>
+        <p>You can delete it in the app, or follow the steps on our <a href="/delete-account">Delete your account page</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <hr class="section-divider"/>
   <section class="section">
     <div class="eyebrow" data-reveal>For Business Owners</div>
     <h2 class="section-title" data-reveal>Your store. Your brand. This system.</h2>
@@ -1157,6 +1582,16 @@
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+
+    // Store list: city chips show one city's stores (2026-11-29)
+    document.querySelectorAll('.city-chip').forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        var city = chip.getAttribute('data-city');
+        document.querySelectorAll('.city-chip').forEach(function (c) { var on = c === chip; c.classList.toggle('on', on); c.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+        document.querySelectorAll('.store-card').forEach(function (card) { card.hidden = !!city && card.getAttribute('data-city') !== city; });
+      });
+    });
 
     // Scroll reveal. [data-reveal] gets .revealed; [data-stagger] gets .on
     // and its children an index so CSS can delay each one a bit more.
