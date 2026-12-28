@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Lucky Stop deals</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0B1730; cursor: none; }
+  img, video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 1.2s ease; }
+  .on { opacity: 1; }
+</style>
+</head>
+<body>
+<img alt=""><img alt=""><video muted playsinline></video>
+<script>
+const pictures = document.querySelectorAll('img');
+const video = document.querySelector('video');
+let list = null, at = -1, shown = null, videoSrc = '';
+
+const isVideo = (item) => item.file.endsWith('.mp4');
+const address = (item) => `deals/${item.file}?v=${list.version}`;
+const wait = (ms) => new Promise((done) => setTimeout(done, ms));
+
+function isOn(item, now = new Date()) {
+  if (!item.when) return true;
+  const part = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'long', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    .formatToParts(now).map((p) => [p.type, p.value]));
+  const [from, to] = list.times[item.when][part.weekday === 'Sunday' ? 'sunday' : 'other'];
+  const time = `${part.hour}:${part.minute}`;
+  return time >= from && time < to;
+}
+
+async function refresh() {
+  try {
+    const next = await (await fetch('deals.json', { cache: 'no-cache' })).json();
+    if (list && next.version !== list.version) return location.reload();
+    if (!list) {
+      list = next;
+      list.items.forEach((item) => fetch(address(item)).catch(() => {}));
+    }
+  } catch { /* offline: keep showing what is already loaded */ }
+}
+
+function show(el) {
+  if (shown && shown !== el) shown.classList.remove('on');
+  el.classList.add('on');
+  shown = el;
+}
+
+async function playPicture(item) {
+  const el = pictures[0] === shown ? pictures[1] : pictures[0];
+  el.src = address(item);
+  await el.decode();
+  show(el);
+  await wait(list.seconds * 1000);
+}
+
+async function playVideo(item) {
+  if (videoSrc !== address(item)) {
+    const answer = await fetch(address(item));
+    if (!answer.ok) throw new Error('video missing');
+    video.src = URL.createObjectURL(await answer.blob());
+    videoSrc = address(item);
+  }
+  video.currentTime = 0;
+  const finished = new Promise((done) => { video.onended = done; });
+  await video.play();
+  show(video);
+  await Promise.race([finished, wait(video.duration * 1000 + 5000)]);
+}
+
+function next() {
+  for (let i = 1; i <= list.items.length; i++) {
+    const n = (at + i) % list.items.length;
+    if (isOn(list.items[n])) { at = n; return list.items[n]; }
+  }
+  return null;
+}
+
+async function run() {
+  while (!list) { await refresh(); if (!list) await wait(3000); }
+  for (;;) {
+    const item = next();
+    try { await (item ? (isVideo(item) ? playVideo(item) : playPicture(item)) : wait(5000)); }
+    catch { await wait(2000); }
+  }
+}
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+run();
+setInterval(refresh, 5 * 60 * 1000);
+</script>
+</body>
+</html>

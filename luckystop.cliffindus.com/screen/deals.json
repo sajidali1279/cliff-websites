@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "seconds": 10,
+  "times": {
+    "breakfast": { "sunday": ["08:00", "10:30"], "other": ["07:00", "10:30"] },
+    "lunch": { "sunday": ["10:30", "19:00"], "other": ["10:30", "19:00"] },
+    "hotfood": { "sunday": ["08:00", "19:00"], "other": ["07:00", "19:00"] }
+  },
+  "items": [
+    { "file": "tenders.jpg", "when": "hotfood" },
+    { "file": "poppers.jpg", "when": "hotfood" },
+    { "file": "corn-dogs.jpg", "when": "hotfood" },
+    { "file": "burritos.jpg", "when": "hotfood" },
+    { "file": "app-video.mp4" }
+  ]
+}
