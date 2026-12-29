@@ -1,0 +1,144 @@
+{
+ "version": 10,
+ "on": "06:00",
+ "off": "23:30",
+ "parts": {
+  "breakfast": [
+   "06:00",
+   "10:30"
+  ],
+  "day": [
+   "10:30",
+   "17:00"
+  ],
+  "evening": [
+   "17:00",
+   "23:30"
+  ]
+ },
+ "items": [
+  {
+   "file": "sign-gas-free-c99bda9aa8.mp4",
+   "lastDay": "2027-03-31",
+   "sha256": "c99bda9aa8bdfc61f169474c52b5673ddc1b79233af42ba71cc8679cd2e061c5",
+   "bytes": 8745429
+  },
+  {
+   "file": "sign-biscuit-695c223ad2.mp4",
+   "when": [
+    "breakfast"
+   ],
+   "sha256": "695c223ad2e1e8f39f725c94ccb19df8df39c9ae3fe853779375915c45d126bc",
+   "bytes": 6855629
+  },
+  {
+   "file": "sign-croissant-87ac42a2ba.mp4",
+   "when": [
+    "breakfast"
+   ],
+   "sha256": "87ac42a2ba8ef4b629a02b5682969bcfb93ec09895e9893ed7823adc0bc67557",
+   "bytes": 6900619
+  },
+  {
+   "file": "sign-burrito-1e12dcf99b.mp4",
+   "when": [
+    "breakfast"
+   ],
+   "sha256": "1e12dcf99b5f23bc079adcaf35b966d0859944ec863b5d5e2d2d01a57645a7c5",
+   "bytes": 6692344
+  },
+  {
+   "file": "menu-breakfast-cd296f3e8b.mp4",
+   "when": [
+    "breakfast"
+   ],
+   "sha256": "cd296f3e8b0c7e60da9d6ca32a998764c2052bbdba5ce91519f69cda4eeed3fe",
+   "bytes": 9008092
+  },
+  {
+   "file": "menu-sandwiches-c3582a79db.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "c3582a79db593c561a27080e931abcd9386053ef3d519bd8c6461d045fdfccd2",
+   "bytes": 10857405
+  },
+  {
+   "file": "sign-tenders-monster-0f42ddfb82.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "0f42ddfb823153eddd016de0f5c6a0629bf3c4de731dfe3ca7ccb9ec3d39f2a0",
+   "bytes": 6730836
+  },
+  {
+   "file": "sign-tenders-4pc-96e1d449f8.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "96e1d449f8c2f42a8e8812910af437c4f2229cb12d5d389be551302a78b8c61c",
+   "bytes": 6927328
+  },
+  {
+   "file": "menu-snacks-c2c9509a86.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "c2c9509a865a309bdc4dc5e97a6170759adaae634272f6409216bf4d32b6f280",
+   "bytes": 10067578
+  },
+  {
+   "file": "sign-poppers-f0bd7118d4.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "f0bd7118d46aa7f75dd9f2e42dcb7e8021c1cd9b68e1e29ed27ce5a0b69be825",
+   "bytes": 6486379
+  },
+  {
+   "file": "sign-corn-dogs-da95691d75.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "da95691d75c2e9211beea96f312a2d9b9b3b5ddd1475f167b7a14d859fed2aa1",
+   "bytes": 6147837
+  },
+  {
+   "file": "menu-loaded-bags-7397be7bce.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "7397be7bced1bc7ac3528e9db19409eeaf07ce24e902f8b1a74edeb7f3bac1d2",
+   "bytes": 8796648
+  },
+  {
+   "file": "sign-burritos-febd9aae7b.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "febd9aae7be0b99b1311ffca3b180e0d9506226d025b6e936418883d7ee8bf7e",
+   "bytes": 6954786
+  },
+  {
+   "file": "sign-chips-drink-4eccb65148.mp4",
+   "when": [
+    "evening"
+   ],
+   "sha256": "4eccb651481072d2e8a8c7da5f195061867fc722e4b1aee1faa438a6fb408543",
+   "bytes": 6657168
+  },
+  {
+   "file": "sign-redbull-70824d45f6.mp4",
+   "when": [
+    "evening"
+   ],
+   "sha256": "70824d45f64d7f92af65fad919d04ada673af37ff020b62ced6dfacaf5fa7f1c",
+   "bytes": 6384452
+  },
+  {
+   "file": "app-video-eda1467fcc.mp4",
+   "sha256": "eda1467fcc521744416f86c9e4b870ddc0ce8d01731e0fd0b4eeb950d2ce92a2",
+   "bytes": 2490649
+  }
+ ]
+}
