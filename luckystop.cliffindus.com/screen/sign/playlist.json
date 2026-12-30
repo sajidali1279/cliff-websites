@@ -1,144 +1,187 @@
 {
- "version": 10,
- "on": "06:00",
- "off": "23:30",
+ "version": 17,
+ "on": "00:00",
+ "off": "24:00",
+ "hours": {
+  "mon": [
+   "06:00",
+   "23:00"
+  ],
+  "tue": [
+   "06:00",
+   "23:00"
+  ],
+  "wed": [
+   "06:00",
+   "23:00"
+  ],
+  "thu": [
+   "06:00",
+   "23:00"
+  ],
+  "fri": [
+   "06:00",
+   "23:00"
+  ],
+  "sat": [
+   "07:00",
+   "23:00"
+  ],
+  "sun": [
+   "08:00",
+   "22:00"
+  ]
+ },
  "parts": {
   "breakfast": [
    "06:00",
-   "10:30"
+   "11:00"
   ],
   "day": [
-   "10:30",
+   "11:00",
    "17:00"
   ],
-  "evening": [
+  "family": [
+   "16:00",
+   "18:00"
+  ],
+  "dinner": [
    "17:00",
-   "23:30"
+   "19:00"
+  ],
+  "evening": [
+   "19:00",
+   "23:00"
   ]
  },
  "items": [
   {
-   "file": "sign-gas-free-c99bda9aa8.mp4",
+   "file": "sign-gas-free-73557b5c15.mp4",
    "lastDay": "2027-03-31",
-   "sha256": "c99bda9aa8bdfc61f169474c52b5673ddc1b79233af42ba71cc8679cd2e061c5",
-   "bytes": 8745429
+   "sha256": "73557b5c15d89a0042a188712824871c611843e158a57adeed4f850b6edbc426",
+   "bytes": 9225847
   },
   {
-   "file": "sign-biscuit-695c223ad2.mp4",
+   "file": "sign-family-12pc-a4e8df73c3.mp4",
+   "when": [
+    "family"
+   ],
+   "sha256": "a4e8df73c3438ef36b8497f200206150ca81090a902a9b3c996895dd0d080869",
+   "bytes": 7174664
+  },
+  {
+   "file": "sign-biscuit-38e63daf71.mp4",
    "when": [
     "breakfast"
    ],
-   "sha256": "695c223ad2e1e8f39f725c94ccb19df8df39c9ae3fe853779375915c45d126bc",
-   "bytes": 6855629
+   "sha256": "38e63daf71f68407c87e77d68c4ce230b184cb0d0e29f58a412a0aedda361180",
+   "bytes": 7187428
   },
   {
-   "file": "sign-croissant-87ac42a2ba.mp4",
+   "file": "sign-croissant-4db3aa4910.mp4",
    "when": [
     "breakfast"
    ],
-   "sha256": "87ac42a2ba8ef4b629a02b5682969bcfb93ec09895e9893ed7823adc0bc67557",
-   "bytes": 6900619
+   "sha256": "4db3aa4910695082764ed59e81bbc41c1958ca5e8ba353b48d82652aa536d2fa",
+   "bytes": 7210786
   },
   {
-   "file": "sign-burrito-1e12dcf99b.mp4",
+   "file": "sign-burrito-2a308fdcbb.mp4",
    "when": [
     "breakfast"
    ],
-   "sha256": "1e12dcf99b5f23bc079adcaf35b966d0859944ec863b5d5e2d2d01a57645a7c5",
-   "bytes": 6692344
+   "sha256": "2a308fdcbb6170245013e3478f096ff8a59588f4d25335dcf08898f50a37114c",
+   "bytes": 6977015
   },
   {
-   "file": "menu-breakfast-cd296f3e8b.mp4",
+   "file": "menu-breakfast-7596b6def4.mp4",
    "when": [
     "breakfast"
    ],
-   "sha256": "cd296f3e8b0c7e60da9d6ca32a998764c2052bbdba5ce91519f69cda4eeed3fe",
-   "bytes": 9008092
+   "sha256": "7596b6def450ed46c125f285e6df38932803207a0e530411767cd56d481a58c8",
+   "bytes": 9787998
   },
   {
-   "file": "menu-sandwiches-c3582a79db.mp4",
+   "file": "sign-chips-drink-0c841e9991.mp4",
    "when": [
-    "day"
-   ],
-   "sha256": "c3582a79db593c561a27080e931abcd9386053ef3d519bd8c6461d045fdfccd2",
-   "bytes": 10857405
-  },
-  {
-   "file": "sign-tenders-monster-0f42ddfb82.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "0f42ddfb823153eddd016de0f5c6a0629bf3c4de731dfe3ca7ccb9ec3d39f2a0",
-   "bytes": 6730836
-  },
-  {
-   "file": "sign-tenders-4pc-96e1d449f8.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "96e1d449f8c2f42a8e8812910af437c4f2229cb12d5d389be551302a78b8c61c",
-   "bytes": 6927328
-  },
-  {
-   "file": "menu-snacks-c2c9509a86.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "c2c9509a865a309bdc4dc5e97a6170759adaae634272f6409216bf4d32b6f280",
-   "bytes": 10067578
-  },
-  {
-   "file": "sign-poppers-f0bd7118d4.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "f0bd7118d46aa7f75dd9f2e42dcb7e8021c1cd9b68e1e29ed27ce5a0b69be825",
-   "bytes": 6486379
-  },
-  {
-   "file": "sign-corn-dogs-da95691d75.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "da95691d75c2e9211beea96f312a2d9b9b3b5ddd1475f167b7a14d859fed2aa1",
-   "bytes": 6147837
-  },
-  {
-   "file": "menu-loaded-bags-7397be7bce.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "7397be7bced1bc7ac3528e9db19409eeaf07ce24e902f8b1a74edeb7f3bac1d2",
-   "bytes": 8796648
-  },
-  {
-   "file": "sign-burritos-febd9aae7b.mp4",
-   "when": [
-    "day"
-   ],
-   "sha256": "febd9aae7be0b99b1311ffca3b180e0d9506226d025b6e936418883d7ee8bf7e",
-   "bytes": 6954786
-  },
-  {
-   "file": "sign-chips-drink-4eccb65148.mp4",
-   "when": [
+    "dinner",
     "evening"
    ],
-   "sha256": "4eccb651481072d2e8a8c7da5f195061867fc722e4b1aee1faa438a6fb408543",
-   "bytes": 6657168
+   "sha256": "0c841e9991dd97ae1b11c12ad59c74336474ee9b9c340507bd5d9a6039284a0e",
+   "bytes": 6983565
   },
   {
-   "file": "sign-redbull-70824d45f6.mp4",
+   "file": "sign-redbull-175226bcf4.mp4",
    "when": [
+    "dinner",
     "evening"
    ],
-   "sha256": "70824d45f64d7f92af65fad919d04ada673af37ff020b62ced6dfacaf5fa7f1c",
-   "bytes": 6384452
+   "sha256": "175226bcf40dce5abe1c3400c12809beb3eb435ae9c95955cb957f588221fee6",
+   "bytes": 6618382
   },
   {
-   "file": "app-video-eda1467fcc.mp4",
-   "sha256": "eda1467fcc521744416f86c9e4b870ddc0ce8d01731e0fd0b4eeb950d2ce92a2",
-   "bytes": 2490649
+   "file": "menu-sandwiches-c70d01cddd.mp4",
+   "when": [
+    "day",
+    "dinner"
+   ],
+   "sha256": "c70d01cdddf28f7fee2a99ecf8203d97cc09dac3d9b9d4cbca9563c3493c3f0a",
+   "bytes": 12473320
+  },
+  {
+   "file": "sign-tenders-monster-f9f8251d47.mp4",
+   "when": [
+    "day",
+    "dinner"
+   ],
+   "sha256": "f9f8251d47d50eb156220f10bedf6ed4c85dd1d142984cbdc44a53aa59355b43",
+   "bytes": 7010714
+  },
+  {
+   "file": "menu-snacks-12e11c1e97.mp4",
+   "when": [
+    "day",
+    "dinner"
+   ],
+   "sha256": "12e11c1e9793ffd51b82049dda8c24fcf7275388ccaecc3dfd7b05818d5044a5",
+   "bytes": 12865125
+  },
+  {
+   "file": "menu-tacos-pizza-c9ac7a5b32.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "c9ac7a5b326f3f79b37cee4c4a6f5970a11cd8ea708c4716c4fcc13b7992e706",
+   "bytes": 7963158
+  },
+  {
+   "file": "sign-corn-dogs-c3732f02bd.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "c3732f02bd7d9b1fd72c734f0bdc6ea0ca5d7c50fa37708c4161f8351adf9b0c",
+   "bytes": 6464607
+  },
+  {
+   "file": "sign-burritos-5692d81b54.mp4",
+   "when": [
+    "day"
+   ],
+   "sha256": "5692d81b547787daad0a0c1155e61be248e818736d86f84ddedea21c937ec9c6",
+   "bytes": 7258839
+  },
+  {
+   "file": "sign-app-tour-a0a67c310e.mp4",
+   "sha256": "a0a67c310eabf1375ac94f25c8f62137bf264f97194be714047b81fe876bedd4",
+   "bytes": 18724455
+  },
+  {
+   "file": "sign-closed-cda0565b4c.mp4",
+   "when": [
+    "closed"
+   ],
+   "sha256": "cda0565b4c47a1b2db00a459c31cc364f293693938e853bad537fa0bd67f8fd2",
+   "bytes": 13954751
   }
  ]
 }
